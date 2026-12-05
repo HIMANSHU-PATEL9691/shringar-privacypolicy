@@ -6,15 +6,15 @@
   <title>Privacy Policy - Shringar Jewellers</title>
   <style>
     :root {
-      --primary: #800020;
-      --primary-light: #FFF5F6;
-      --gold: #D4AF37;
-      --gold-dark: #996515;
-      --text-main: #1A1A1A;
-      --text-muted: #666666;
-      --bg: #FAFAF8;
+      --primary: #7A1326;
+      --primary-light: #FAF0F2;
+      --gold: #C9972E;
+      --gold-dark: #99711C;
+      --text-main: #1A1818;
+      --text-muted: #6B6565;
+      --bg: #F9F7F4;
       --card-bg: #FFFFFF;
-      --border: #E8E8E4;
+      --border: #ECE7E1;
     }
     * {
       box-sizing: border-box;
@@ -29,7 +29,7 @@
       padding: 24px 16px;
     }
     .container {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto;
       background: var(--card-bg);
       border-radius: 16px;
@@ -54,7 +54,7 @@
       padding: 4px 12px;
       border-radius: 20px;
       margin-bottom: 12px;
-      border: 1px solid rgba(128, 0, 32, 0.15);
+      border: 1px solid rgba(122, 19, 38, 0.18);
     }
     h1 {
       color: var(--primary);
@@ -118,10 +118,16 @@
     }
     .contact-box {
       background: #FFFDF9;
-      border: 1px solid #F0E6D8;
+      border: 1px solid #EBD8AE;
       border-radius: 12px;
       padding: 16px;
       margin-top: 14px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
     }
     .btn-whatsapp {
       display: inline-flex;
@@ -132,9 +138,20 @@
       text-decoration: none;
       font-weight: 700;
       font-size: 14px;
-      padding: 10px 20px;
+      padding: 10px 18px;
       border-radius: 8px;
-      margin-top: 12px;
+    }
+    .btn-email {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 8px;
     }
     .footer {
       text-align: center;
@@ -150,74 +167,90 @@
     <div class="header">
       <div class="badge">Google Play Store Compliant</div>
       <h1>Shringar Jewellers</h1>
-      <div class="subtitle">Mobile Application Privacy & Data Protection Policy</div>
-      <div class="last-updated">Last Updated: October 2026</div>
+      <div class="subtitle">Mobile Application Privacy &amp; Data Protection Policy</div>
+      <div class="last-updated">Last Updated: December 2026</div>
     </div>
 
     <div class="section">
-      <h2>1. Overview & Purpose</h2>
+      <h2>1. Overview &amp; App Functionality</h2>
       <p>
-        <strong>Shringar Jewellers</strong> ("we", "our", or "us") operates this mobile e-commerce application to provide users with certified gold, diamond, and silver jewellery browsing, real-time live bullion pricing, and direct doorstep order fulfillment.
+        <strong>Shringar Jewellers</strong> ("we", "our", or "us") operates the Shringar Jewellers mobile application (<code>com.himanshu.shringarjewellers</code>) combining our certified jewellery store with a Digital Gold &amp; Silver (Simulated Sandbox) module.
       </p>
+      <ul>
+        <li><strong>Jewellery Catalog &amp; Search:</strong> Browse certified gold, diamond, and silver ornaments with transparent pricing based on weight, purity (24K/22K/18K/14K/925 Silver), making charges, and applicable GST.</li>
+        <li><strong>Customer Accounts, Cart, Wishlist &amp; Addresses:</strong> Secure account registration/login, shopping bag, saved wishlist items, and multiple shipping addresses.</li>
+        <li><strong>Orders, Tracking &amp; Invoices:</strong> Track jewellery orders through Pending, Confirmed, Hallmarking, Dispatched, and Delivered stages.</li>
+        <li><strong>Live Gold &amp; Silver Rates:</strong> View daily store bullion rates and real-time updates for 24K, 22K, 18K Gold, and Silver, along with an interactive jewellery price estimator.</li>
+        <li><strong>Digital Gold &amp; Silver (Simulated Sandbox Mode):</strong> Explore simulated 24K Gold, 22K Gold, and 999 Silver buying, selling, SIP plans, ledger statements, and physical showroom redemption requests. All Digital Metal trading is currently in <strong>SANDBOX simulation mode</strong>—no real money, payment gateway, or live bullion trading occurs.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>2. Information Collected &amp; Device Permissions</h2>
+      <p>We collect only the information required to operate app features and request only essential network permissions:</p>
+      <ul>
+        <li><strong>Account &amp; Profile Data:</strong> Full Name, Email Address, 10-digit Mobile Number, Username, and encrypted Password hash.</li>
+        <li><strong>Shipping &amp; Contact Information:</strong> Recipient Name, Phone Number, Street Address, City, State, PIN code, and address label (Home/Work) used solely for order delivery.</li>
+        <li><strong>Order &amp; Transaction Records:</strong> Jewellery items ordered, weight, purity, selected size, order totals, payment method selection, and delivery tracking status.</li>
+        <li><strong>KYC &amp; Bank Details (Digital Metal Sandbox):</strong> If you use the optional PAN/KYC &amp; Bank Accounts section, masked PAN/KYC status and payout bank details (account holder name, masked account number, IFSC) are stored solely for sandbox verification and redemption workflows.</li>
+        <li><strong>No Sensitive Card/PIN Storage:</strong> We DO NOT collect or store credit/debit card numbers, CVVs, net-banking passwords, or UPI PINs.</li>
+        <li><strong>Minimal Android Permissions:</strong> The app only uses <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions to communicate with our API. It does not access your contacts, microphone, SMS, call logs, or background GPS location.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>3. How We Use Your Information</h2>
+      <ul>
+        <li><strong>Order Fulfillment &amp; Hallmarking:</strong> To process jewellery orders, verify BIS Hallmarking, generate GST invoices, and coordinate insured delivery to your saved address.</li>
+        <li><strong>Account &amp; Session Security:</strong> To authenticate sign-ins, sync your cart and wishlist across sessions, and protect against unauthorized access.</li>
+        <li><strong>Digital Metal Sandbox &amp; Redemptions:</strong> To track simulated metal wallet balances, SIP schedules, ledger statements, and showroom physical redemption verification codes.</li>
+        <li><strong>Customer Support:</strong> To respond to your queries, order updates, or account deletion requests via WhatsApp or Email.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>4. Third-Party Sharing &amp; Zero Ad Tracking</h2>
+      <ul>
+        <li><strong>No Data Sale:</strong> We strictly DO NOT sell, rent, or trade your personal data to any advertisers, data brokers, or third-party marketers.</li>
+        <li><strong>No Advertising SDKs:</strong> The app contains no ad networks, no cross-app tracking, and no behavioral advertising SDKs.</li>
+        <li><strong>Delivery &amp; Logistics Partners:</strong> Recipient name, shipping address, and phone number are shared solely with authorized courier services (e.g. BlueDart, Sequel Logistics, SpeedPost) to deliver your orders.</li>
+        <li><strong>Legal &amp; Tax Compliance:</strong> Invoice and GST records may be retained or disclosed only where required by applicable Indian law or government tax authorities.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>5. Data Security, Retention &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>Encryption in Transit &amp; Storage:</strong> All API traffic is transmitted over HTTPS/TLS. Passwords are hashed using Bcrypt, session tokens are stored in encrypted device SecureStore, and application data is stored in a secured PostgreSQL database.</li>
+        <li><strong>Account &amp; Data Deletion Rights:</strong> Users may request permanent deletion of their account and personal profile at any time by emailing <strong>support@shringarjewellers.com</strong> or messaging <strong>+91 96913 65052</strong> on WhatsApp from their registered contact.</li>
+        <li><strong>What Happens Upon Deletion:</strong> Once verified, account credentials, saved addresses, cart, and wishlist are permanently erased and sign-in access is immediately revoked. Minimal invoice/ledger records may be retained only where legally mandated for GST/tax audit compliance.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>6. Children's Privacy (18+ Eligibility)</h2>
       <p>
-        This Privacy Policy explains what information is collected by our app, why it is collected, and how we safeguard user data in strict compliance with Google Play Store User Data & Privacy policies.
+        Shringar Jewellers is intended for adults aged 18 years and older. Our services, jewellery purchases, and digital metal features are not directed to children under 13 (or under 18), and we do not knowingly collect personal information from minors.
       </p>
     </div>
 
     <div class="section">
-      <h2>2. Information Collected & Features</h2>
-      <p>Our app only collects data necessary to operate its core jewellery e-commerce features:</p>
-      <ul>
-        <li><strong>Account Registration Data:</strong> User's Full Name, 10-digit Mobile Number, Username, and Encrypted Password for secure account creation and login.</li>
-        <li><strong>Delivery Address Information:</strong> Recipient Name, Mobile Number, Street Address, City, State, and PIN code used solely to dispatch and deliver jewellery orders.</li>
-        <li><strong>Cart & Wishlist:</strong> Saved jewellery selections and ring/bangle customization sizes.</li>
-        <li><strong>Order Records & Invoices:</strong> Items ordered, weight, metal purity (24K/22K/18K/Silver), total price, payment selection, and tracking numbers.</li>
-        <li><strong>No Sensitive Financial Storage:</strong> We do NOT collect or store credit/debit card numbers, CVVs, net banking passwords, or UPI PINs. All payments are processed through secure, bank-grade payment channels.</li>
-        <li><strong>Zero Unnecessary Permissions:</strong> The app does not access your contacts, camera roll, microphone, or background GPS location.</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>3. How We Use Your Data</h2>
-      <ul>
-        <li><strong>Order Fulfillment:</strong> To process, hallmark, pack, and ship your jewellery pieces to your saved shipping address.</li>
-        <li><strong>Order Tracking:</strong> To provide live order status updates (Pending, Confirmed, Hallmarking, Dispatched, Delivered) along with courier tracking numbers.</li>
-        <li><strong>Account Security:</strong> To verify login sessions, maintain your cart/wishlist sync, and protect against fraudulent activity.</li>
-        <li><strong>Customer Care:</strong> To respond to customer queries when initiated by the user via WhatsApp support.</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>4. Third-Party Sharing & Zero Advertising</h2>
-      <ul>
-        <li><strong>No Data Sale:</strong> We strictly DO NOT sell, rent, or trade your personal data to any third-party advertisers or data brokers.</li>
-        <li><strong>Logistics Couriers:</strong> Delivery address and recipient phone numbers are shared solely with authorized courier services (e.g. BlueDart, Sequel Logistics, SpeedPost) to complete parcel delivery.</li>
-        <li><strong>Legal Compliance:</strong> Transaction invoices and GST tax records are maintained in accordance with applicable statutory Indian laws.</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>5. Security & Permanent Account Deletion</h2>
-      <ul>
-        <li><strong>Password Cryptography:</strong> All user passwords are encrypted using salted cryptographic hashing (Bcrypt) prior to database storage.</li>
-        <li><strong>SSL/TLS Encryption:</strong> All app-to-server data communications are protected with 256-bit SSL encryption.</li>
-        <li><strong>Account Deletion Rights:</strong> Store administrators can permanently delete customer accounts upon request from the Admin Panel. Upon deletion, all user credentials, personal data, and active sessions are permanently erased from MongoDB, and the user is immediately blocked from signing into the app.</li>
-        <li><strong>Self-Request:</strong> Users can request immediate account deletion at any time by contacting our support team.</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>6. Store Contact & Grievance Details</h2>
+      <h2>7. Developer &amp; Store Contact</h2>
       <div class="contact-box">
-        <p><strong>App Developer & Controller:</strong> Shringar Jewellers</p>
-        <p><strong>WhatsApp Support:</strong> +91 96913 65052</p>
-        <a href="https://wa.me/919691365052" class="btn-whatsapp" target="_blank">Chat with Us on WhatsApp</a>
+        <p><strong>App Developer &amp; Controller:</strong> Shringar Jewellers</p>
+        <p><strong>Privacy &amp; Support Email:</strong> support@shringarjewellers.com</p>
+        <p><strong>Phone &amp; WhatsApp Support:</strong> +91 96913 65052</p>
+        <p><strong>Registered Store Address:</strong> Shop No. 12-14, Gold Souk Market, Zaveri Bazaar, Mumbai 400002</p>
+        <div class="btn-row">
+          <a href="https://wa.me/919691365052" class="btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+          <a href="mailto:support@shringarjewellers.com?subject=Privacy%20%26%20Account%20Data%20Request" class="btn-email">Email Privacy Support</a>
+        </div>
       </div>
     </div>
 
     <div class="footer">
       <p>© 2026 Shringar Jewellers. All Rights Reserved.</p>
-      <p>Complies with Google Play Developer Policy Center - Privacy & Security Requirements.</p>
+      <p>Complies with Google Play Developer Policy Center – User Data &amp; Privacy Requirements.</p>
     </div>
   </div>
 
